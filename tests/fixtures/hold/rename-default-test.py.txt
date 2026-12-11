@@ -1,0 +1,7 @@
+"""Caller Sweep hold: a renamed parameter whose default also changed."""
+from tools.helper import configure
+
+
+def test_omitted():
+    """Call with no argument."""
+    configure()

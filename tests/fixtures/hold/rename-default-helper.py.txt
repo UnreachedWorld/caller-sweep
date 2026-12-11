@@ -1,0 +1,6 @@
+"""Synthetic helper after the rename and the default change."""
+
+
+def configure(chosen=False):
+    """Return the chosen flag."""
+    return chosen

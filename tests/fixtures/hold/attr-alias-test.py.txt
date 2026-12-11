@@ -1,0 +1,8 @@
+"""Caller Sweep hold: an attribute saved in a variable is unknown."""
+import tools.helper as mod
+
+
+def test_saved(tmp_path):
+    """Call the saved attribute without the new seal."""
+    p = mod.configure
+    p(tmp_path)

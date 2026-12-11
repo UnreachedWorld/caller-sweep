@@ -1,0 +1,6 @@
+"""Synthetic helper for the Caller Sweep hold corpus."""
+
+
+def configure(folder):
+    """Return the folder path."""
+    return folder

@@ -1,0 +1,17 @@
+"""Caller Sweep hold: a while call and a factory saved in a name."""
+from tools.helper import configure
+
+
+def factory():
+    """Return the helper."""
+    return configure
+
+
+def test_while(tmp_path):
+    """Call the helper from a while, then through a saved factory result."""
+    flag = tmp_path
+    while flag and configure(tmp_path):
+        configure(tmp_path)
+    helper = factory()
+    helper(tmp_path)
+    factory()(tmp_path)

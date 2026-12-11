@@ -1,0 +1,8 @@
+"""Synthetic helper for the Caller Sweep hold corpus."""
+
+MARK = "mark.yaml"
+
+
+def configure(scratch, seal=MARK):
+    """Return the scratch path and the seal."""
+    return scratch, seal

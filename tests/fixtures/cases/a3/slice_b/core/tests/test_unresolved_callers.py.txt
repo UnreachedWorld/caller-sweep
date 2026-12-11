@@ -1,0 +1,40 @@
+"""Caller Sweep corpus A3: calls the tool cannot resolve statically; each must be reported UNKNOWN, never clean."""
+import functools
+import importlib
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+import sample_helper  # noqa: E402
+from sample_helper import configure  # noqa: E402
+
+
+def make():
+    """Return the helper through a factory."""
+    return configure
+
+
+def test_alias_variable(tmp_path):
+    """Call through a variable alias."""
+    h = configure
+    assert h(tmp_path)
+
+
+def test_factory(tmp_path):
+    """Call through a factory's return value."""
+    assert make()(tmp_path)
+
+
+def test_getattr(tmp_path):
+    """Call through getattr on the module."""
+    assert getattr(sample_helper, "configure")(tmp_path)
+
+
+def test_partial(tmp_path):
+    """Call through functools.partial."""
+    assert functools.partial(configure)(tmp_path)
+
+
+def test_dynamic_import(tmp_path):
+    """Call through a module imported by name at run time."""
+    assert importlib.import_module("sample_helper").configure(tmp_path)

@@ -1,0 +1,13 @@
+"""Caller Sweep hold: one call inside a branch is one row."""
+from tools.helper import configure
+
+
+def test_branch(tmp_path):
+    """Call the helper inside a branch, a try, and a with."""
+    if tmp_path:
+        configure(tmp_path)
+    try:
+        configure(tmp_path)
+    finally:
+        with tmp_path:
+            configure(tmp_path)

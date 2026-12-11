@@ -1,0 +1,13 @@
+"""Caller Sweep hold: a tools-package import is still a caller."""
+import tools.helper
+from tools.helper import configure as tf
+
+
+def test_alias(tmp_path):
+    """Call the imported alias without the new seal."""
+    tf(tmp_path)
+
+
+def test_dotted(tmp_path):
+    """Call through the package without the new seal."""
+    tools.helper.configure(tmp_path)

@@ -1,0 +1,12 @@
+"""Caller Sweep hold: renaming a parameter is a signature change."""
+from tools.helper import configure
+
+
+def test_omitted():
+    """Call with no argument."""
+    configure()
+
+
+def test_passed(tmp_path):
+    """Pass the renamed parameter by position."""
+    configure(tmp_path)

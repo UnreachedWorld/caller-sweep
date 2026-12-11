@@ -1,0 +1,7 @@
+"""Caller Sweep hold: a caller under scripts."""
+from tools.helper import configure
+
+
+def run(tmp_path):
+    """Call the helper and omit the new seal."""
+    return configure(tmp_path)

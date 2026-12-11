@@ -1,0 +1,12 @@
+"""Caller Sweep hold: a helper reached through a returned module is unknown."""
+import tools.helper
+
+
+def load():
+    """Return the helper module."""
+    return tools.helper
+
+
+def test_loaded(tmp_path):
+    """Call through the returned module without the new seal."""
+    load().configure(tmp_path)

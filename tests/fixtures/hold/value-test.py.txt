@@ -1,0 +1,30 @@
+"""Caller Sweep hold: a helper passed as a value is unknown."""
+import tools.helper as th
+from tools.helper import configure as f
+
+
+def run(fn, n):
+    """Return the function it was given."""
+    return fn
+
+
+def test_callback():
+    """Hand the helper to a wrapper."""
+    run(f, 1)
+
+
+def test_attribute():
+    """Hand the helper attribute to a wrapper."""
+    run(th.configure, 2)
+
+
+def test_dict():
+    """Store the helper in a dict and call it later."""
+    table = {"a": f}
+    table["a"](3)
+
+
+def test_list():
+    """Store the helper attribute in a list and call it later."""
+    calls = [th.configure]
+    calls[0](6)

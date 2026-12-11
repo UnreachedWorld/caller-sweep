@@ -1,0 +1,6 @@
+"""Synthetic helper before a rename that also changes the default."""
+
+
+def configure(schedule_id=None):
+    """Return the schedule id."""
+    return schedule_id

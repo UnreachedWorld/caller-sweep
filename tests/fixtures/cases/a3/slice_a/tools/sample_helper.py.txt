@@ -1,0 +1,9 @@
+"""Synthetic helper for the Caller Sweep corpus (slice A): adds a seal parameter with a new default."""
+
+MARK = "mark.yaml"
+LEGACY_SEAL = "legacy.yaml"
+
+
+def configure(scratch, seal=MARK):
+    """Return a fixed pair for the corpus, naming the seal."""
+    return scratch, seal

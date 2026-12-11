@@ -1,0 +1,6 @@
+"""Synthetic helper for the Caller Sweep hold corpus."""
+
+
+def configure(scratch):
+    """Return the scratch path."""
+    return scratch

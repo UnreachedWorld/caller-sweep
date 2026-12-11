@@ -1,0 +1,8 @@
+"""Caller Sweep hold: partial imported by name is unknown."""
+from functools import partial
+from tools.helper import configure
+
+
+def test_partial(tmp_path):
+    """Call through partial without the new seal."""
+    partial(configure)(tmp_path)

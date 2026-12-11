@@ -1,0 +1,21 @@
+"""Caller Sweep hold: the header is the call, and an alias of an alias."""
+from tools.helper import configure
+
+
+def test_headers(tmp_path):
+    """Call the helper as the whole header."""
+    if configure(tmp_path):
+        pass
+    while configure(tmp_path):
+        break
+    for _item in configure(tmp_path):
+        break
+    with configure(tmp_path):
+        pass
+
+
+def test_chain(tmp_path):
+    """Call the helper through a second name."""
+    first = configure
+    second = first
+    second(tmp_path)

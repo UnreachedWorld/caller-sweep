@@ -1,0 +1,11 @@
+"""Caller Sweep corpus A4: slice A only renames a local variable, so this caller gives no row."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from sample_helper import configure  # noqa: E402
+
+
+def test_plain(tmp_path):
+    """Call with the default."""
+    assert configure(tmp_path)

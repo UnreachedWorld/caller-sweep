@@ -1,0 +1,6 @@
+"""Synthetic helper for the Caller Sweep corpus (base): builds rules with no seal parameter."""
+
+
+def configure(scratch):
+    """Return a fixed pair for the corpus."""
+    return scratch, "seed"

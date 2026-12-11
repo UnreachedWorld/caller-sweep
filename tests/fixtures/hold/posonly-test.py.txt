@@ -1,0 +1,12 @@
+"""Caller Sweep hold: a positional-only seal is visible to the checker."""
+from tools.helper import configure
+
+
+def test_omitted():
+    """Leave the positional-only seal out."""
+    configure()
+
+
+def test_passed():
+    """Pass the positional-only seal by position."""
+    configure("legacy.yaml")

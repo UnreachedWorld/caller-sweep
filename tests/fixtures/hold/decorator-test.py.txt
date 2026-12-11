@@ -1,0 +1,18 @@
+"""Caller Sweep hold: a call in a decorator or a default is still a caller."""
+from tools.helper import configure
+
+
+def outer(fn):
+    """Return the function unchanged."""
+    return fn
+
+
+@outer(configure(None))
+def test_decorated():
+    """The decorator calls the helper."""
+    return None
+
+
+def test_default(tmp_path=configure(None)):
+    """The default calls the helper."""
+    return tmp_path

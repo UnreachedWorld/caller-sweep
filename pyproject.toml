@@ -1,0 +1,18 @@
+# Copyright (c) 2026 Unreached. Licensed under the terms in LICENSE.
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caller-sweep"
+version = "0.1.0"
+description = "Name callers that omit a default another change set changed"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+caller-sweep = "caller_sweep:main"
+
+[tool.setuptools]
+py-modules = ["caller_sweep"]
